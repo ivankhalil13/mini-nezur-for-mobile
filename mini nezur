@@ -1,0 +1,10 @@
+mini-nezur/
+├── index.html          ← Main interface
+├── styles.css          ← Design
+├── app.js              ← Your JavaScript
+├── manifest.webmanifest← PWA settings
+├── sw.js               ← Offline support
+├── icon.svg            ← App icon
+├── icon-192.png        ← Small icon
+├── icon-512.png        ← Large icon
+└── README.md           ← Project description
